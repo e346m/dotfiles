@@ -12,7 +12,7 @@
       antigravity  # Antigravity CLI (agy) — Linux only
       cloudflared
       code-cursor
-      cursor-cli
+      grok-build
       dbeaver-bin
       herdr
       mysql80

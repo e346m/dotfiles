@@ -42,7 +42,7 @@
         claude-latency = prev.callPackage (./. + "/pkgs/claude-latency.nix") { };
         tsm = prev.callPackage (./. + "/pkgs/tsm.nix") { };
         llama-diffusion = prev.callPackage (./. + "/pkgs/llama-diffusion.nix") { };
-        cursor-cli = prev.callPackage (./. + "/pkgs/cursor-cli.nix") { };
+        grok-build = prev.callPackage (./. + "/pkgs/grok-build.nix") { };
         code-cursor = prev.unstable.code-cursor;
         codex = prev.unstable.codex;
         ghostty = prev.unstable.ghostty;
